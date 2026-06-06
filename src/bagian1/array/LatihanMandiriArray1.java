@@ -1,6 +1,6 @@
 package bagian1.array;
 
-public class LatihanMandiri1 {
+public class LatihanMandiriArray1 {
     public static void main(String[] args) {
         double[] suhu = {36.5, 38.2, 35.0, 37.8, 39.1, 34.6};
         

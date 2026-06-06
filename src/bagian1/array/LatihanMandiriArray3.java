@@ -1,6 +1,6 @@
 package bagian1.array;
 
-public class LatihanMandiri3 {
+public class LatihanMandiriArray3 {
     public static void main(String[] args) {
         int[] angka = {4, 8, 15, 16, 23, 42};
         
